@@ -200,7 +200,7 @@ h1 {
         min-height: calc(100vh - 32px);
         min-height: calc(100svh - 32px);
         margin: 16px auto;
-        padding: 3rem 1rem;
+        padding: 2.5rem 1rem;
         display: flex;
         flex-direction: column;
         gap: unset;
@@ -235,7 +235,7 @@ h1 {
     .mark-deco {
         width: min(80%, 255px);
         top: 50%;
-        left: 52.5%;
+        left: 52%;
         transform: translate(-50%, -50%);
     }
     .mark-deco-plus {
@@ -243,7 +243,7 @@ h1 {
         z-index: -1;
         position: absolute;
         top: 40%;
-        left: 47.5%;
+        left: 48%;
         transform: translate(-50%, -50%);
         width: min(80%, 255px);
         aspect-ratio: 5 / 3;

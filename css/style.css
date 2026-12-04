@@ -200,7 +200,7 @@ h1 {
         min-height: calc(100vh - 32px);
         min-height: calc(100svh - 32px);
         margin: 16px auto;
-        padding: 3rem 2rem;
+        padding: 3rem 1rem;
         display: flex;
         flex-direction: column;
         gap: unset;

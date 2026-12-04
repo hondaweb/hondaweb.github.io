@@ -281,6 +281,7 @@ h1 {
     color: #888;
     font-size: 12px;
     text-align: center;
+    text-wrap: balance;
 }
 @media (prefers-reduced-motion: reduce) {
     * {
